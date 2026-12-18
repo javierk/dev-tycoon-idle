@@ -1,0 +1,11 @@
+{
+  "name": "Dev Tycoon Idle",
+  "short_name": "DevTycoon",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1b1c26",
+  "theme_color": "#1b1c26",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
